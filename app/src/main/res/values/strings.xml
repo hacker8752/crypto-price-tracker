@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Coinpeek</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_no_internet">No internet connection. Check your network and try again.</string>
+    <string name="error_timeout">Request timed out. Please try again.</string>
+    <string name="error_rate_limited">Too many requests. Please wait a moment and try again.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="empty_state_title">Nothing here yet</string>
+
+    <!-- Home -->
+    <string name="home_trending">Trending</string>
+    <string name="home_top_coins">Top Coins</string>
+    <string name="home_gainers">Biggest Gainers</string>
+    <string name="home_losers">Biggest Losers</string>
+    <string name="home_pull_refresh">Pull to refresh</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search coins…</string>
+    <string name="search_recent">Recent Searches</string>
+    <string name="search_clear">Clear</string>
+    <string name="search_no_results">No coins found for \"%s\"</string>
+
+    <!-- Watchlist -->
+    <string name="watchlist_empty_title">Your watchlist is empty</string>
+    <string name="watchlist_empty_subtitle">Search for coins and add them to your watchlist</string>
+    <string name="watchlist_add">Add to Watchlist</string>
+    <string name="watchlist_remove">Remove from Watchlist</string>
+    <string name="watchlist_added">Added to watchlist</string>
+    <string name="watchlist_removed">Removed from watchlist</string>
+
+    <!-- Coin Details -->
+    <string name="coin_market_cap">Market Cap</string>
+    <string name="coin_market_cap_rank">Rank</string>
+    <string name="coin_volume_24h">24h Volume</string>
+    <string name="coin_high_24h">24h High</string>
+    <string name="coin_low_24h">24h Low</string>
+    <string name="coin_ath">All-Time High</string>
+    <string name="coin_ath_date">ATH Date</string>
+    <string name="coin_circulating_supply">Circulating Supply</string>
+    <string name="coin_total_supply">Total Supply</string>
+    <string name="coin_max_supply">Max Supply</string>
+    <string name="coin_about">About</string>
+    <string name="coin_website">Website</string>
+    <string name="coin_chart_1d">1D</string>
+    <string name="coin_chart_7d">7D</string>
+    <string name="coin_chart_30d">30D</string>
+    <string name="coin_chart_1y">1Y</string>
+
+    <!-- Settings -->
+    <string name="settings_currency">Display Currency</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_clear_searches">Clear Recent Searches</string>
+    <string name="settings_about">About</string>
+    <string name="settings_api_attribution">Market data provided by CoinGecko</string>
+
+    <!-- Accessibility -->
+    <string name="cd_coin_logo">Coin logo</string>
+    <string name="cd_price_up">Price increased</string>
+    <string name="cd_price_down">Price decreased</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search coins</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_add_watchlist">Add to watchlist</string>
+    <string name="cd_remove_watchlist">Remove from watchlist</string>
+</resources>
